@@ -47,3 +47,4 @@ Existing files are kept. To pull later template changes, run
 .github/scripts/ci.sh            # with what's already installed
 .github/scripts/ci.sh --install  # install dependencies first, like CI
 ```
+
